@@ -1,3 +1,2 @@
-# Latest version
-
-Mac OS: 
+ - Latest: [Download](https://github.com/ledongthuc/awssecretsmanagerui/releases/tag/v0.0.1)
+ - Version 0.0.1: [Download](https://github.com/ledongthuc/awssecretsmanagerui/releases/tag/v0.0.1)
